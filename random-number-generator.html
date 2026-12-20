@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Random Number Generator – Pick Numbers Between Any Range | ToolNova</title>
+<meta name="description" content="Generate one or many random whole numbers between a minimum and maximum you choose, with an option to avoid duplicates. Copy the results in one click.">
+<script>try{var t=localStorage.getItem('tn-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="app">
+<aside id="side">
+  <a class="brand" href="index.html"><span class="logo">◆</span>ToolNova</a>
+  <nav id="nav">
+    <a href="index.html">🏠 Home</a>
+    <a href="username-generator.html" data-s="username generator create catchy usernames in any style">🧑‍🎤 Username Generator</a>
+    <a href="qr-code-generator.html" data-s="qr code generator turn text or links into a downloadable qr">▦ QR Code Generator</a>
+    <a href="password-generator.html" data-s="password generator strong random passwords, your rules">🔐 Password Generator</a>
+    <a href="image-converter.html" data-s="image converter convert between png, jpg and webp">🔄 Image Converter</a>
+    <a href="image-compressor.html" data-s="image compressor shrink images with adjustable quality">🗜️ Image Compressor</a>
+    <a href="word-character-counter.html" data-s="word &amp; character counter live counts while you type">🔢 Word &amp; Character Counter</a>
+    <a href="random-number-generator.html" class="on" aria-current="page" data-s="random number generator pick numbers between any min and max">🎲 Random Number Generator</a>
+    <a href="color-palette-generator.html" data-s="color palette generator beautiful palettes with hex codes">🎨 Color Palette Generator</a>
+    <a href="unit-converter.html" data-s="unit converter length, weight and temperature">📏 Unit Converter</a>
+    <a href="text-formatter.html" data-s="text formatter change case and clean up spacing">✍️ Text Formatter</a>
+  </nav>
+  <!-- AD SLOT (sidebar): paste your ad code inside this div later -->
+  <div class="ad ad-side" id="ad-side">Advertisement space</div>
+</aside>
+<div class="main">
+<header class="top">
+  <button class="btn sec ico" id="menu" aria-label="Menu">☰</button>
+  <input id="q" type="search" placeholder="Search tools…  (e.g. QR, password, image)" aria-label="Search tools">
+  <button class="btn sec ico" id="theme" aria-label="Toggle light or dark theme"></button>
+</header>
+<main>
+<!-- AD SLOT (top banner): paste your ad code inside this div later -->
+<div class="ad" id="ad-top">Advertisement space</div>
+
+<section class="view on" id="v-random">
+<h1><span aria-hidden="true">🎲</span> Random Number Generator</h1>
+<p class="mut">Pick numbers between any min and max</p>
+<noscript><div class="card"><p>This tool needs JavaScript to run. The description below is still available.</p></div></noscript>
+<div class="card">
+  <div class="row"><label>Minimum<input type="number" id="rn-min" value="1"></label><label>Maximum<input type="number" id="rn-max" value="100"></label><label>How many<input type="number" id="rn-n" value="1" min="1" max="1000"></label></div>
+  <div class="row"><label class="chk"><input type="checkbox" id="rn-u">No duplicates</label></div>
+  <div class="row"><button class="btn" id="rn-go">Generate</button><button class="btn sec" id="rn-copy">Copy</button><button class="btn sec" id="rn-reset">Reset</button></div>
+  <div class="out" id="rn-out" style="font-size:34px"></div>
+</div>
+</section>
+
+<section class="about">
+<h2>About the Random Number Generator</h2>
+<p>The Random Number Generator picks whole numbers between a minimum and maximum, both included. You can ask for up to 1,000 numbers at once and switch on “No duplicates” for unique results.</p>
+<p>It is handy for games, giveaways, picking turns or quick decisions. It is not meant for security purposes. For passwords, use the Password Generator instead.</p>
+<h2>How to use it</h2>
+<ol>
+<li>Enter the minimum and maximum.</li>
+<li>Choose how many numbers you want.</li>
+<li>Tick “No duplicates” if every number must be different.</li>
+<li>Press Generate, then Copy to save the result.</li>
+</ol>
+<p><a href="index.html">← Back to all ToolNova tools</a></p>
+</section>
+
+<!-- AD SLOT (bottom banner): paste your ad code inside this div later -->
+<div class="ad" id="ad-bottom">Advertisement space</div>
+<footer>© ToolNova · All tools run locally in your browser · Nothing is uploaded</footer>
+</main>
+</div>
+</div>
+<div id="toast"></div>
+<script src="assets/common.js"></script>
+<script src="assets/random.js"></script>
+</body>
+</html>

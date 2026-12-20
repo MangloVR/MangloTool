@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Text Formatter – Change Case and Remove Extra Spaces | ToolNova</title>
+<meta name="description" content="Change text to uppercase, lowercase, title case or sentence case, and remove extra spaces or line breaks. Includes undo, copy and download.">
+<script>try{var t=localStorage.getItem('tn-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="app">
+<aside id="side">
+  <a class="brand" href="index.html"><span class="logo">◆</span>ToolNova</a>
+  <nav id="nav">
+    <a href="index.html">🏠 Home</a>
+    <a href="username-generator.html" data-s="username generator create catchy usernames in any style">🧑‍🎤 Username Generator</a>
+    <a href="qr-code-generator.html" data-s="qr code generator turn text or links into a downloadable qr">▦ QR Code Generator</a>
+    <a href="password-generator.html" data-s="password generator strong random passwords, your rules">🔐 Password Generator</a>
+    <a href="image-converter.html" data-s="image converter convert between png, jpg and webp">🔄 Image Converter</a>
+    <a href="image-compressor.html" data-s="image compressor shrink images with adjustable quality">🗜️ Image Compressor</a>
+    <a href="word-character-counter.html" data-s="word &amp; character counter live counts while you type">🔢 Word &amp; Character Counter</a>
+    <a href="random-number-generator.html" data-s="random number generator pick numbers between any min and max">🎲 Random Number Generator</a>
+    <a href="color-palette-generator.html" data-s="color palette generator beautiful palettes with hex codes">🎨 Color Palette Generator</a>
+    <a href="unit-converter.html" data-s="unit converter length, weight and temperature">📏 Unit Converter</a>
+    <a href="text-formatter.html" class="on" aria-current="page" data-s="text formatter change case and clean up spacing">✍️ Text Formatter</a>
+  </nav>
+  <!-- AD SLOT (sidebar): paste your ad code inside this div later -->
+  <div class="ad ad-side" id="ad-side">Advertisement space</div>
+</aside>
+<div class="main">
+<header class="top">
+  <button class="btn sec ico" id="menu" aria-label="Menu">☰</button>
+  <input id="q" type="search" placeholder="Search tools…  (e.g. QR, password, image)" aria-label="Search tools">
+  <button class="btn sec ico" id="theme" aria-label="Toggle light or dark theme"></button>
+</header>
+<main>
+<!-- AD SLOT (top banner): paste your ad code inside this div later -->
+<div class="ad" id="ad-top">Advertisement space</div>
+
+<section class="view on" id="v-formatter">
+<h1><span aria-hidden="true">✍️</span> Text Formatter</h1>
+<p class="mut">Change case and clean up spacing</p>
+<noscript><div class="card"><p>This tool needs JavaScript to run. The description below is still available.</p></div></noscript>
+<div class="card">
+  <textarea id="tf-t" placeholder="Type or paste your text here…"></textarea>
+  <div class="row" style="margin:14px 0 8px">
+    <button class="btn" data-f="upper">UPPERCASE</button><button class="btn" data-f="lower">lowercase</button><button class="btn" data-f="title">Title Case</button><button class="btn" data-f="sentence">Sentence case</button>
+    <button class="btn" data-f="spaces">Remove extra spaces</button><button class="btn" data-f="breaks">Remove line breaks</button>
+  </div>
+  <div class="row" style="margin:0"><button class="btn sec" id="tf-undo">Undo</button><button class="btn sec" id="tf-copy">Copy</button><button class="btn sec" id="tf-dl">Download .txt</button><button class="btn sec" id="tf-reset">Reset</button></div>
+</div>
+</section>
+
+<section class="about">
+<h2>About the Text Formatter</h2>
+<p>The Text Formatter fixes common text problems in one click. It can switch text to UPPERCASE, lowercase, Title Case or Sentence case, remove extra spaces, and join broken lines by removing line breaks.</p>
+<p>If a change is not what you wanted, press Undo. Your text stays in your browser.</p>
+<h2>How to use it</h2>
+<ol>
+<li>Paste or type your text into the box.</li>
+<li>Press a button to apply a change.</li>
+<li>Press Undo to reverse the last change.</li>
+<li>Use Copy or Download .txt to keep the result.</li>
+</ol>
+<p><a href="index.html">← Back to all ToolNova tools</a></p>
+</section>
+
+<!-- AD SLOT (bottom banner): paste your ad code inside this div later -->
+<div class="ad" id="ad-bottom">Advertisement space</div>
+<footer>© ToolNova · All tools run locally in your browser · Nothing is uploaded</footer>
+</main>
+</div>
+</div>
+<div id="toast"></div>
+<script src="assets/common.js"></script>
+<script src="assets/formatter.js"></script>
+</body>
+</html>

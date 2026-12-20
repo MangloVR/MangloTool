@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Image Compressor – Reduce Image File Size | ToolNova</title>
+<meta name="description" content="Reduce the file size of JPG, PNG and WebP images with an adjustable quality slider. See before and after sizes and download the result. Works offline.">
+<script>try{var t=localStorage.getItem('tn-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="app">
+<aside id="side">
+  <a class="brand" href="index.html"><span class="logo">◆</span>ToolNova</a>
+  <nav id="nav">
+    <a href="index.html">🏠 Home</a>
+    <a href="username-generator.html" data-s="username generator create catchy usernames in any style">🧑‍🎤 Username Generator</a>
+    <a href="qr-code-generator.html" data-s="qr code generator turn text or links into a downloadable qr">▦ QR Code Generator</a>
+    <a href="password-generator.html" data-s="password generator strong random passwords, your rules">🔐 Password Generator</a>
+    <a href="image-converter.html" data-s="image converter convert between png, jpg and webp">🔄 Image Converter</a>
+    <a href="image-compressor.html" class="on" aria-current="page" data-s="image compressor shrink images with adjustable quality">🗜️ Image Compressor</a>
+    <a href="word-character-counter.html" data-s="word &amp; character counter live counts while you type">🔢 Word &amp; Character Counter</a>
+    <a href="random-number-generator.html" data-s="random number generator pick numbers between any min and max">🎲 Random Number Generator</a>
+    <a href="color-palette-generator.html" data-s="color palette generator beautiful palettes with hex codes">🎨 Color Palette Generator</a>
+    <a href="unit-converter.html" data-s="unit converter length, weight and temperature">📏 Unit Converter</a>
+    <a href="text-formatter.html" data-s="text formatter change case and clean up spacing">✍️ Text Formatter</a>
+  </nav>
+  <!-- AD SLOT (sidebar): paste your ad code inside this div later -->
+  <div class="ad ad-side" id="ad-side">Advertisement space</div>
+</aside>
+<div class="main">
+<header class="top">
+  <button class="btn sec ico" id="menu" aria-label="Menu">☰</button>
+  <input id="q" type="search" placeholder="Search tools…  (e.g. QR, password, image)" aria-label="Search tools">
+  <button class="btn sec ico" id="theme" aria-label="Toggle light or dark theme"></button>
+</header>
+<main>
+<!-- AD SLOT (top banner): paste your ad code inside this div later -->
+<div class="ad" id="ad-top">Advertisement space</div>
+
+<section class="view on" id="v-compressor">
+<h1><span aria-hidden="true">🗜️</span> Image Compressor</h1>
+<p class="mut">Shrink images with adjustable quality</p>
+<noscript><div class="card"><p>This tool needs JavaScript to run. The description below is still available.</p></div></noscript>
+<div class="card">
+  <label class="drop" id="cp-drop"><input type="file" accept="image/*" hidden><b>Click to choose</b> or drag an image here<br><small class="mut">Compression happens in your browser</small></label>
+  <div class="row" style="margin-top:14px">
+    <label>Quality: <b id="cp-qv" style="color:var(--tx)">70</b>%<input type="range" id="cp-q" min="1" max="100" value="70"></label>
+    <label>Output format<select id="cp-fmt"><option value="image/jpeg">JPG</option><option value="image/webp">WebP</option></select></label>
+  </div>
+  <div class="row"><button class="btn" id="cp-dl" disabled>Download</button><button class="btn sec" id="cp-reset">Reset</button></div>
+  <div id="cp-info"></div>
+</div>
+</section>
+
+<section class="about">
+<h2>About the Image Compressor</h2>
+<p>The Image Compressor makes images smaller by saving them again at a lower quality as JPG or WebP. You can move the quality slider and see the before and after file sizes update straight away.</p>
+<p>Everything runs in your browser and nothing is uploaded. Lower quality means a smaller file but more visible loss of detail, so try a few settings. For some images, such as small or already compressed ones, the result can be larger, and the tool tells you when that happens.</p>
+<h2>How to use it</h2>
+<ol>
+<li>Click the upload area or drag an image onto it.</li>
+<li>Choose JPG or WebP as the output format.</li>
+<li>Adjust the quality slider and watch the file size change.</li>
+<li>Press Download to save the compressed image.</li>
+</ol>
+<p><a href="index.html">← Back to all ToolNova tools</a></p>
+</section>
+
+<!-- AD SLOT (bottom banner): paste your ad code inside this div later -->
+<div class="ad" id="ad-bottom">Advertisement space</div>
+<footer>© ToolNova · All tools run locally in your browser · Nothing is uploaded</footer>
+</main>
+</div>
+</div>
+<div id="toast"></div>
+<script src="assets/common.js"></script>
+<script src="assets/compressor.js"></script>
+</body>
+</html>

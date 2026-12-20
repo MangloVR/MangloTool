@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Username Generator – Create Username Ideas Online | ToolNova</title>
+<meta name="description" content="Generate username ideas in cool, gamer, cute, professional or fantasy styles. Pick how many names you want, add numbers if you like, then copy or download them.">
+<script>try{var t=localStorage.getItem('tn-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="app">
+<aside id="side">
+  <a class="brand" href="index.html"><span class="logo">◆</span>ToolNova</a>
+  <nav id="nav">
+    <a href="index.html">🏠 Home</a>
+    <a href="username-generator.html" class="on" aria-current="page" data-s="username generator create catchy usernames in any style">🧑‍🎤 Username Generator</a>
+    <a href="qr-code-generator.html" data-s="qr code generator turn text or links into a downloadable qr">▦ QR Code Generator</a>
+    <a href="password-generator.html" data-s="password generator strong random passwords, your rules">🔐 Password Generator</a>
+    <a href="image-converter.html" data-s="image converter convert between png, jpg and webp">🔄 Image Converter</a>
+    <a href="image-compressor.html" data-s="image compressor shrink images with adjustable quality">🗜️ Image Compressor</a>
+    <a href="word-character-counter.html" data-s="word &amp; character counter live counts while you type">🔢 Word &amp; Character Counter</a>
+    <a href="random-number-generator.html" data-s="random number generator pick numbers between any min and max">🎲 Random Number Generator</a>
+    <a href="color-palette-generator.html" data-s="color palette generator beautiful palettes with hex codes">🎨 Color Palette Generator</a>
+    <a href="unit-converter.html" data-s="unit converter length, weight and temperature">📏 Unit Converter</a>
+    <a href="text-formatter.html" data-s="text formatter change case and clean up spacing">✍️ Text Formatter</a>
+  </nav>
+  <!-- AD SLOT (sidebar): paste your ad code inside this div later -->
+  <div class="ad ad-side" id="ad-side">Advertisement space</div>
+</aside>
+<div class="main">
+<header class="top">
+  <button class="btn sec ico" id="menu" aria-label="Menu">☰</button>
+  <input id="q" type="search" placeholder="Search tools…  (e.g. QR, password, image)" aria-label="Search tools">
+  <button class="btn sec ico" id="theme" aria-label="Toggle light or dark theme"></button>
+</header>
+<main>
+<!-- AD SLOT (top banner): paste your ad code inside this div later -->
+<div class="ad" id="ad-top">Advertisement space</div>
+
+<section class="view on" id="v-username">
+<h1><span aria-hidden="true">🧑‍🎤</span> Username Generator</h1>
+<p class="mut">Create catchy usernames in any style</p>
+<noscript><div class="card"><p>This tool needs JavaScript to run. The description below is still available.</p></div></noscript>
+<div class="card">
+  <div class="row">
+    <label>Style<select id="un-style"><option>Cool</option><option>Gamer</option><option>Cute</option><option>Professional</option><option>Fantasy</option></select></label>
+    <label>How many<select id="un-n"><option>5</option><option selected>10</option><option>20</option></select></label>
+    <label class="chk"><input type="checkbox" id="un-num" checked>Add numbers</label>
+  </div>
+  <div class="row"><button class="btn" id="un-go">Generate</button><button class="btn sec" id="un-copy">Copy all</button><button class="btn sec" id="un-dl">Download .txt</button><button class="btn sec" id="un-reset">Reset</button></div>
+  <p class="mut" style="margin-bottom:10px;font-size:13px">Click any name to copy it.</p>
+  <div class="chips" id="un-out"></div>
+</div>
+</section>
+
+<section class="about">
+<h2>About the Username Generator</h2>
+<p>The Username Generator combines random words into username ideas in five styles: Cool, Gamer, Cute, Professional and Fantasy. It is a quick way to get ideas for a game, a social profile or a forum account.</p>
+<p>The names are only suggestions. The tool does not check whether a name is already taken, so you will still need to try it on the site where you want to use it.</p>
+<h2>How to use it</h2>
+<ol>
+<li>Choose a style and how many names you want (5, 10 or 20).</li>
+<li>Tick or untick “Add numbers” to include a number at the end.</li>
+<li>Press Generate. Click a name to copy it, or use Copy all or Download .txt.</li>
+<li>Press Generate again for a fresh set.</li>
+</ol>
+<p><a href="index.html">← Back to all ToolNova tools</a></p>
+</section>
+
+<!-- AD SLOT (bottom banner): paste your ad code inside this div later -->
+<div class="ad" id="ad-bottom">Advertisement space</div>
+<footer>© ToolNova · All tools run locally in your browser · Nothing is uploaded</footer>
+</main>
+</div>
+</div>
+<div id="toast"></div>
+<script src="assets/common.js"></script>
+<script src="assets/username.js"></script>
+</body>
+</html>

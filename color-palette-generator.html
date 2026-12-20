@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Color Palette Generator – Create Palettes with HEX Codes | ToolNova</title>
+<meta name="description" content="Generate five-colour palettes with HEX codes. Choose from five schemes, lock colours you like, then copy the codes or download them as CSS.">
+<script>try{var t=localStorage.getItem('tn-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="app">
+<aside id="side">
+  <a class="brand" href="index.html"><span class="logo">◆</span>ToolNova</a>
+  <nav id="nav">
+    <a href="index.html">🏠 Home</a>
+    <a href="username-generator.html" data-s="username generator create catchy usernames in any style">🧑‍🎤 Username Generator</a>
+    <a href="qr-code-generator.html" data-s="qr code generator turn text or links into a downloadable qr">▦ QR Code Generator</a>
+    <a href="password-generator.html" data-s="password generator strong random passwords, your rules">🔐 Password Generator</a>
+    <a href="image-converter.html" data-s="image converter convert between png, jpg and webp">🔄 Image Converter</a>
+    <a href="image-compressor.html" data-s="image compressor shrink images with adjustable quality">🗜️ Image Compressor</a>
+    <a href="word-character-counter.html" data-s="word &amp; character counter live counts while you type">🔢 Word &amp; Character Counter</a>
+    <a href="random-number-generator.html" data-s="random number generator pick numbers between any min and max">🎲 Random Number Generator</a>
+    <a href="color-palette-generator.html" class="on" aria-current="page" data-s="color palette generator beautiful palettes with hex codes">🎨 Color Palette Generator</a>
+    <a href="unit-converter.html" data-s="unit converter length, weight and temperature">📏 Unit Converter</a>
+    <a href="text-formatter.html" data-s="text formatter change case and clean up spacing">✍️ Text Formatter</a>
+  </nav>
+  <!-- AD SLOT (sidebar): paste your ad code inside this div later -->
+  <div class="ad ad-side" id="ad-side">Advertisement space</div>
+</aside>
+<div class="main">
+<header class="top">
+  <button class="btn sec ico" id="menu" aria-label="Menu">☰</button>
+  <input id="q" type="search" placeholder="Search tools…  (e.g. QR, password, image)" aria-label="Search tools">
+  <button class="btn sec ico" id="theme" aria-label="Toggle light or dark theme"></button>
+</header>
+<main>
+<!-- AD SLOT (top banner): paste your ad code inside this div later -->
+<div class="ad" id="ad-top">Advertisement space</div>
+
+<section class="view on" id="v-palette">
+<h1><span aria-hidden="true">🎨</span> Color Palette Generator</h1>
+<p class="mut">Beautiful palettes with HEX codes</p>
+<noscript><div class="card"><p>This tool needs JavaScript to run. The description below is still available.</p></div></noscript>
+<div class="card">
+  <div class="row"><label>Scheme<select id="pl-s"><option>Random</option><option>Analogous</option><option>Complementary</option><option>Triadic</option><option>Monochrome</option></select></label>
+  <button class="btn" id="pl-go">Generate</button></div>
+  <div class="pal" id="pl-out"></div>
+  <p class="mut" style="font-size:13px;margin-bottom:12px">Click a colour to copy its HEX code. Use 🔓 to lock a colour while you generate more.</p>
+  <div class="row" style="margin:0"><button class="btn sec" id="pl-copy">Copy all HEX</button><button class="btn sec" id="pl-dl">Download .css</button><button class="btn sec" id="pl-reset">Reset</button></div>
+</div>
+</section>
+
+<section class="about">
+<h2>About the Color Palette Generator</h2>
+<p>The Color Palette Generator creates sets of five colours that work together. Pick a scheme (Random, Analogous, Complementary, Triadic or Monochrome) and press Generate.</p>
+<p>If you like a colour, lock it with the padlock and generate again to keep it while the others change. Each colour is shown as a HEX code you can copy. You can also download the palette as CSS variables for a web project.</p>
+<h2>How to use it</h2>
+<ol>
+<li>Choose a scheme and press Generate.</li>
+<li>Click a colour to copy its HEX code.</li>
+<li>Lock the colours you want to keep, then generate again.</li>
+<li>Use Copy all HEX or Download .css to save the palette.</li>
+</ol>
+<p><a href="index.html">← Back to all ToolNova tools</a></p>
+</section>
+
+<!-- AD SLOT (bottom banner): paste your ad code inside this div later -->
+<div class="ad" id="ad-bottom">Advertisement space</div>
+<footer>© ToolNova · All tools run locally in your browser · Nothing is uploaded</footer>
+</main>
+</div>
+</div>
+<div id="toast"></div>
+<script src="assets/common.js"></script>
+<script src="assets/palette.js"></script>
+</body>
+</html>

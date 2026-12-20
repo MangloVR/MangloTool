@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>QR Code Generator – Make and Download QR Codes as PNG | ToolNova</title>
+<meta name="description" content="Create a QR code from any text or web link and download it as a PNG image. It works offline and your text is never uploaded anywhere.">
+<script>try{var t=localStorage.getItem('tn-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="app">
+<aside id="side">
+  <a class="brand" href="index.html"><span class="logo">◆</span>ToolNova</a>
+  <nav id="nav">
+    <a href="index.html">🏠 Home</a>
+    <a href="username-generator.html" data-s="username generator create catchy usernames in any style">🧑‍🎤 Username Generator</a>
+    <a href="qr-code-generator.html" class="on" aria-current="page" data-s="qr code generator turn text or links into a downloadable qr">▦ QR Code Generator</a>
+    <a href="password-generator.html" data-s="password generator strong random passwords, your rules">🔐 Password Generator</a>
+    <a href="image-converter.html" data-s="image converter convert between png, jpg and webp">🔄 Image Converter</a>
+    <a href="image-compressor.html" data-s="image compressor shrink images with adjustable quality">🗜️ Image Compressor</a>
+    <a href="word-character-counter.html" data-s="word &amp; character counter live counts while you type">🔢 Word &amp; Character Counter</a>
+    <a href="random-number-generator.html" data-s="random number generator pick numbers between any min and max">🎲 Random Number Generator</a>
+    <a href="color-palette-generator.html" data-s="color palette generator beautiful palettes with hex codes">🎨 Color Palette Generator</a>
+    <a href="unit-converter.html" data-s="unit converter length, weight and temperature">📏 Unit Converter</a>
+    <a href="text-formatter.html" data-s="text formatter change case and clean up spacing">✍️ Text Formatter</a>
+  </nav>
+  <!-- AD SLOT (sidebar): paste your ad code inside this div later -->
+  <div class="ad ad-side" id="ad-side">Advertisement space</div>
+</aside>
+<div class="main">
+<header class="top">
+  <button class="btn sec ico" id="menu" aria-label="Menu">☰</button>
+  <input id="q" type="search" placeholder="Search tools…  (e.g. QR, password, image)" aria-label="Search tools">
+  <button class="btn sec ico" id="theme" aria-label="Toggle light or dark theme"></button>
+</header>
+<main>
+<!-- AD SLOT (top banner): paste your ad code inside this div later -->
+<div class="ad" id="ad-top">Advertisement space</div>
+
+<section class="view on" id="v-qr">
+<h1><span aria-hidden="true">▦</span> QR Code Generator</h1>
+<p class="mut">Turn text or links into a downloadable QR</p>
+<noscript><div class="card"><p>This tool needs JavaScript to run. The description below is still available.</p></div></noscript>
+<div class="card">
+  <div class="row"><label>Text or URL<textarea id="qr-t" style="min-height:90px" placeholder="https://example.com"></textarea></label></div>
+  <div class="row"><label>Image size<select id="qr-s"><option value="256">About 256 px</option><option value="512" selected>About 512 px</option><option value="1024">About 1024 px</option></select></label>
+  <button class="btn" id="qr-dl" disabled>Download PNG</button><button class="btn sec" id="qr-reset">Reset</button></div>
+  <div class="qrbox"><canvas id="qr-cv" width="10" height="10"></canvas></div>
+  <small id="qr-m" class="mut"></small>
+</div>
+</section>
+
+<section class="about">
+<h2>About the QR Code Generator</h2>
+<p>The QR Code Generator turns a web address or any short text into a QR code that phones can scan. The code is drawn in your browser, so the text you enter is never sent to a server.</p>
+<p>It handles text up to about 210 characters, which is enough for most links. The code is black on white with a quiet border, which scanners read most reliably. Test it with your phone before printing it.</p>
+<h2>How to use it</h2>
+<ol>
+<li>Type or paste a link or text into the box. The code appears as you type.</li>
+<li>Pick an approximate image size.</li>
+<li>Press Download PNG to save the image.</li>
+<li>Use Reset to clear the box and start again.</li>
+</ol>
+<p><a href="index.html">← Back to all ToolNova tools</a></p>
+</section>
+
+<!-- AD SLOT (bottom banner): paste your ad code inside this div later -->
+<div class="ad" id="ad-bottom">Advertisement space</div>
+<footer>© ToolNova · All tools run locally in your browser · Nothing is uploaded</footer>
+</main>
+</div>
+</div>
+<div id="toast"></div>
+<script src="assets/common.js"></script>
+<script src="assets/qr-encoder.js"></script>
+<script src="assets/qr.js"></script>
+</body>
+</html>

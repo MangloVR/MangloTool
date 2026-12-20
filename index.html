@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ToolNova – Free Online Tools That Work in Your Browser</title>
+<meta name="description" content="ToolNova offers 10 free online tools: QR codes, passwords, image conversion and compression, word counter, colour palettes and more. Private and offline.">
+<script>try{var t=localStorage.getItem('tn-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="app">
+<aside id="side">
+  <a class="brand" href="index.html"><span class="logo">◆</span>ToolNova</a>
+  <nav id="nav">
+    <a href="index.html" class="on" aria-current="page">🏠 Home</a>
+    <a href="username-generator.html" data-s="username generator create catchy usernames in any style">🧑‍🎤 Username Generator</a>
+    <a href="qr-code-generator.html" data-s="qr code generator turn text or links into a downloadable qr">▦ QR Code Generator</a>
+    <a href="password-generator.html" data-s="password generator strong random passwords, your rules">🔐 Password Generator</a>
+    <a href="image-converter.html" data-s="image converter convert between png, jpg and webp">🔄 Image Converter</a>
+    <a href="image-compressor.html" data-s="image compressor shrink images with adjustable quality">🗜️ Image Compressor</a>
+    <a href="word-character-counter.html" data-s="word &amp; character counter live counts while you type">🔢 Word &amp; Character Counter</a>
+    <a href="random-number-generator.html" data-s="random number generator pick numbers between any min and max">🎲 Random Number Generator</a>
+    <a href="color-palette-generator.html" data-s="color palette generator beautiful palettes with hex codes">🎨 Color Palette Generator</a>
+    <a href="unit-converter.html" data-s="unit converter length, weight and temperature">📏 Unit Converter</a>
+    <a href="text-formatter.html" data-s="text formatter change case and clean up spacing">✍️ Text Formatter</a>
+  </nav>
+  <!-- AD SLOT (sidebar): paste your ad code inside this div later -->
+  <div class="ad ad-side" id="ad-side">Advertisement space</div>
+</aside>
+<div class="main">
+<header class="top">
+  <button class="btn sec ico" id="menu" aria-label="Menu">☰</button>
+  <input id="q" type="search" placeholder="Search tools…  (e.g. QR, password, image)" aria-label="Search tools">
+  <button class="btn sec ico" id="theme" aria-label="Toggle light or dark theme"></button>
+</header>
+<main>
+<!-- AD SLOT (top banner): paste your ad code inside this div later -->
+<div class="ad" id="ad-top">Advertisement space</div>
+
+<section class="view on" id="v-home">
+  <div class="hero">
+    <h1>Free online tools,<br>fast, private &amp; offline.</h1>
+    <p>Welcome to ToolNova. Everything runs inside your browser, so your files and text never leave your computer.</p>
+    <span class="pill">10 tools</span><span class="pill">100% offline</span><span class="pill">No sign-up</span><span class="pill">Private by design</span>
+  </div>
+  <h2 style="margin-top:28px">All tools</h2>
+  <div class="grid" id="tiles">
+  <a class="tile" href="username-generator.html" data-s="username generator create catchy usernames in any style"><span aria-hidden="true">🧑‍🎤</span><b>Username Generator</b><small>Create catchy usernames in any style</small></a>
+  <a class="tile" href="qr-code-generator.html" data-s="qr code generator turn text or links into a downloadable qr"><span aria-hidden="true">▦</span><b>QR Code Generator</b><small>Turn text or links into a downloadable QR</small></a>
+  <a class="tile" href="password-generator.html" data-s="password generator strong random passwords, your rules"><span aria-hidden="true">🔐</span><b>Password Generator</b><small>Strong random passwords, your rules</small></a>
+  <a class="tile" href="image-converter.html" data-s="image converter convert between png, jpg and webp"><span aria-hidden="true">🔄</span><b>Image Converter</b><small>Convert between PNG, JPG and WebP</small></a>
+  <a class="tile" href="image-compressor.html" data-s="image compressor shrink images with adjustable quality"><span aria-hidden="true">🗜️</span><b>Image Compressor</b><small>Shrink images with adjustable quality</small></a>
+  <a class="tile" href="word-character-counter.html" data-s="word &amp; character counter live counts while you type"><span aria-hidden="true">🔢</span><b>Word &amp; Character Counter</b><small>Live counts while you type</small></a>
+  <a class="tile" href="random-number-generator.html" data-s="random number generator pick numbers between any min and max"><span aria-hidden="true">🎲</span><b>Random Number Generator</b><small>Pick numbers between any min and max</small></a>
+  <a class="tile" href="color-palette-generator.html" data-s="color palette generator beautiful palettes with hex codes"><span aria-hidden="true">🎨</span><b>Color Palette Generator</b><small>Beautiful palettes with HEX codes</small></a>
+  <a class="tile" href="unit-converter.html" data-s="unit converter length, weight and temperature"><span aria-hidden="true">📏</span><b>Unit Converter</b><small>Length, weight and temperature</small></a>
+  <a class="tile" href="text-formatter.html" data-s="text formatter change case and clean up spacing"><span aria-hidden="true">✍️</span><b>Text Formatter</b><small>Change case and clean up spacing</small></a>
+  </div>
+  <p id="nores" class="mut" style="display:none;margin-top:18px">No tools match your search.</p>
+</section>
+
+<section class="about">
+<h2>About ToolNova</h2>
+<p>ToolNova is a small collection of everyday tools: a username generator, QR code generator, password generator, image converter, image compressor, word and character counter, random number generator, colour palette generator, unit converter and text formatter. Each tool has its own page.</p>
+<p>All processing happens in your web browser. Images, text and passwords are not uploaded to a server, and the tools keep working without an internet connection once the page has loaded.</p>
+</section>
+
+<!-- AD SLOT (bottom banner): paste your ad code inside this div later -->
+<div class="ad" id="ad-bottom">Advertisement space</div>
+<footer>© ToolNova · All tools run locally in your browser · Nothing is uploaded</footer>
+</main>
+</div>
+</div>
+<div id="toast"></div>
+<script src="assets/common.js"></script>
+</body>
+</html>
